@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMU Quiz Premium Test</title>
+<meta name="description" content="Premium test version of the FMU past papers quiz. Developed by Dr. Habib Ullah, Batch 30, Faisalabad Medical University (FMU).">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div>
+    <p class="eyebrow">Test Website</p>
+    <h1>FMU Quiz</h1>
+    <p class="credit">Developed by <strong>Dr. Habib Ullah</strong>, Batch 30, Faisalabad Medical University (FMU)</p>
+  </div>
+  <div class="top-actions">
+    <button id="textBtn" type="button">Text Size</button>
+    <button id="themeBtn" type="button">Dark</button>
+  </div>
+</header>
+<main>
+  <section class="hero card">
+    <div>
+      <h2>Past papers, one question at a time.</h2>
+      <p>Learn with instant explanations, or sit an exam-style paper with review at the end.</p>
+      <div class="stats">
+        <div><strong id="totalStat">—</strong><span>MCQs</span></div>
+        <div><strong id="paperStat">—</strong><span>Papers</span></div>
+        <div><strong id="subjectStat">—</strong><span>Subjects</span></div>
+      </div>
+    </div>
+    <div class="mode-box">
+      <label>Mode
+        <select id="modeSelect"><option value="learn">Learn Mode</option><option value="exam">Exam Mode</option></select>
+      </label>
+      <label>Question count
+        <select id="countSelect"><option>10</option><option>20</option><option>30</option><option value="all">Full set</option></select>
+      </label>
+      <button id="continueBtn" type="button">Continue</button>
+      <button id="mistakesBtn" type="button">Review Mistakes</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Find Questions</h2>
+    <div class="filters">
+      <input id="searchInput" type="search" placeholder="Search topic, chapter, paper, or keyword">
+      <select id="subjectSelect"><option value="">All subjects</option></select>
+      <select id="paperSelect"><option value="">All papers</option></select>
+      <select id="statusSelect"><option value="">All status</option><option value="unseen">Unseen</option><option value="wrong">Wrong before</option><option value="bookmarked">Bookmarked</option></select>
+      <button id="startBtn" type="button">Start Quiz</button>
+    </div>
+    <p id="matchLine" class="muted"></p>
+    <div id="paperGroups" class="paper-groups"></div>
+  </section>
+
+  <section id="quizCard" class="card hidden" aria-live="polite">
+    <div class="quiz-head">
+      <div><p id="quizMeta" class="eyebrow"></p><h2 id="quizTitle">Quiz</h2></div>
+      <div class="quiz-tools"><span id="timer">00:00</span><button id="hideTimerBtn" type="button">Hide Timer</button><button id="finishBtn" type="button">Finish</button></div>
+    </div>
+    <div class="progress"><div id="progressBar"></div></div>
+    <div id="navigator" class="navigator"></div>
+    <article class="question-box">
+      <p id="questionMeta" class="muted"></p>
+      <h3 id="questionText"></h3>
+      <div id="options"></div>
+      <div class="confidence">
+        <span>Confidence:</span>
+        <button type="button" data-conf="Sure">Sure</button>
+        <button type="button" data-conf="Unsure">Unsure</button>
+        <button type="button" data-conf="Guessed">Guessed</button>
+      </div>
+      <div class="question-actions">
+        <button id="checkBtn" type="button">Check Answer</button>
+        <button id="flagBtn" type="button">Flag</button>
+        <button id="bookmarkBtn" type="button">Bookmark</button>
+        <button id="prevBtn" type="button">Previous</button>
+        <button id="nextBtn" type="button">Next</button>
+      </div>
+      <div id="explanation" class="explanation hidden"></div>
+    </article>
+  </section>
+
+  <section id="resultCard" class="card hidden"></section>
+
+  <section class="card">
+    <h2>Your Progress</h2>
+    <div id="progressBox" class="progress-grid"></div>
+  </section>
+</main>
+<footer>© All rights are reserved. Test build only. The live FMU Quiz website is separate.</footer>
+<script src="app.js"></script>
+</body>
+</html>

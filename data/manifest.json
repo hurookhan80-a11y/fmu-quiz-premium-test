@@ -1,0 +1,124 @@
+{
+  "total": 3113,
+  "past": 2933,
+  "practice": 180,
+  "papers": 37,
+  "paperNames": [
+    "Block A Proff — Batch 28",
+    "Other / Unlabeled",
+    "Block B — Batch 29",
+    "Anatomy Upper Limb Test",
+    "Upper Limb Written — Batch 29",
+    "Block B — Batch 30",
+    "Block B Send-up — Batch 30",
+    "Block C — Batch 29",
+    "Block C Send-up",
+    "Block C Send-up — Batch 29",
+    "Block C Proff — Batch 28",
+    "Biochemistry MCQs & Clinicals — Block 1",
+    "Biochemistry Assessment — Batch 29",
+    "Physiology Assessment 1",
+    "Physiology Block B Assessment",
+    "Physiology Assessment",
+    "Block C Send-up — Batch 27",
+    "Block A Proff",
+    "Block A Proff — Batch 27",
+    "Block C Proff — Batch 27",
+    "Send-up / Prof",
+    "Block B Send-up — Batch 29",
+    "Block A — Batch 30",
+    "Block A Send-up — Batch 30",
+    "Block A — Batch 29",
+    "Block A Send-up — Batch 29",
+    "Block A — Batch 28",
+    "Block A Send-up — Batch 28",
+    "Block B Send-up — Batch 27",
+    "Block A Send-up — Batch 27",
+    "Block B Proff — Batch 27",
+    "Block B Proff — Batch 28",
+    "Block C — Batch 30",
+    "Block C Send-up — Batch 30",
+    "Block A Proff — Batch 29",
+    "Block B Proff — Batch 29",
+    "Block C Proff — Batch 29"
+  ],
+  "paperGroups": [
+    {
+      "batch": "Batch 30",
+      "papers": [
+        "Block B — Batch 30",
+        "Block B Send-up — Batch 30",
+        "Block A — Batch 30",
+        "Block A Send-up — Batch 30",
+        "Block C — Batch 30",
+        "Block C Send-up — Batch 30"
+      ]
+    },
+    {
+      "batch": "Batch 29",
+      "papers": [
+        "Block B — Batch 29",
+        "Upper Limb Written — Batch 29",
+        "Block C — Batch 29",
+        "Block C Send-up — Batch 29",
+        "Biochemistry Assessment — Batch 29",
+        "Block B Send-up — Batch 29",
+        "Block A — Batch 29",
+        "Block A Send-up — Batch 29",
+        "Block A Proff — Batch 29",
+        "Block B Proff — Batch 29",
+        "Block C Proff — Batch 29"
+      ]
+    },
+    {
+      "batch": "Batch 28",
+      "papers": [
+        "Block A Proff — Batch 28",
+        "Block C Proff — Batch 28",
+        "Block A — Batch 28",
+        "Block A Send-up — Batch 28",
+        "Block B Proff — Batch 28"
+      ]
+    },
+    {
+      "batch": "Batch 27",
+      "papers": [
+        "Block C Send-up — Batch 27",
+        "Block A Proff — Batch 27",
+        "Block C Proff — Batch 27",
+        "Block B Send-up — Batch 27",
+        "Block A Send-up — Batch 27",
+        "Block B Proff — Batch 27"
+      ]
+    },
+    {
+      "batch": "Other Papers",
+      "papers": [
+        "Other / Unlabeled",
+        "Anatomy Upper Limb Test",
+        "Block C Send-up",
+        "Biochemistry MCQs & Clinicals — Block 1",
+        "Physiology Assessment 1",
+        "Physiology Block B Assessment",
+        "Physiology Assessment",
+        "Block A Proff",
+        "Send-up / Prof"
+      ]
+    }
+  ],
+  "subjects": {
+    "General Anatomy": 51,
+    "Histology": 151,
+    "Gross Anatomy": 594,
+    "Embryology": 197,
+    "Biochemistry": 749,
+    "Physiology": 1284,
+    "Pharmacology": 20,
+    "Pathology": 30,
+    "Community Medicine": 33,
+    "Forensic Medicine": 3,
+    "Microbiology": 1
+  },
+  "generatedFrom": "FMU quiz bank snapshot",
+  "sha256": "bae588cca4c7979e16e3e2715d062e062349b193d8788cf0b18d13a69ed0d078"
+}
